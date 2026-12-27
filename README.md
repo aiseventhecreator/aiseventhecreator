@@ -42,12 +42,14 @@ The 69 logic checks passed, and a live Chrome session verified all ten challenge
 
 **The goal:** make a service estimate easier to understand and review before it is shared.
 
+**[Try the live Concierge One demo](https://aiseventhecreator.github.io/concierge-one-demo/)**
+
 - Three fictional service scenarios, adjustable scope, itemized integer-cents estimate and contingency.
 - Human review gate, revision audit trail and local JSON export; changes invalidate approval.
 - Original deterministic demonstration, not live AI inference or the private commercial application.
 - [Source and architecture](https://github.com/aiseventhecreator/concierge-one-demo) · [14 tests, including 256 generated arithmetic cases](https://github.com/aiseventhecreator/concierge-one-demo/blob/main/tests/engine.test.cjs) · [Release review](https://github.com/aiseventhecreator/concierge-one-demo/pull/1).
 
-All 14 engine tests passed in the development workspace. Cross-browser testing and real operational validation remain separate next steps.
+All 14 engine tests passed in the development workspace. A live Chrome check exercised scope calculation, approval, edit invalidation, recalculation and JSON download. Cross-browser/mobile testing and real operational validation remain separate next steps.
 
 ## How I approach building
 
