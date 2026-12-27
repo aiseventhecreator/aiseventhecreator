@@ -18,7 +18,7 @@ Today, I'm building and learning through applied AI, workflow automation, creati
 | **Concierge One** | Fragmented customer intake and estimating can make service-business workflows unreliable. | [Public-safe demo repository](https://github.com/aiseventhecreator/concierge-one-demo): fictional scope, transparent estimate, human review and export; private application remains separate. |
 | **EX1 Revenue Intelligence Lab** | Large prospect lists are not useful without fit evidence and prioritization. | [Original public demo](https://github.com/aiseventhecreator/ex1-revenue-intelligence-lab): 12 fictional accounts, explainable scoring, evidence gaps, hard holds and reviewed discovery shortlist. |
 | **EX1 Command Center** | Managing projects, approvals and progress across disconnected tools creates friction. | [Original public demo](https://github.com/aiseventhecreator/ex1-command-center-demo): nine fictional missions, dependency gates, approval and interruption recovery. |
-| **EX1 AIR Bridge** | Work across different devices can become inconsistent or interrupted. | Private experiment; public case study describes checkpoints, verification and controlled recovery. |
+| **EX1 AIR Bridge** | Work across different devices can become inconsistent or interrupted. | [Original public recovery simulation](https://github.com/aiseventhecreator/ex1-air-recovery-demo): staged vs committed work, interrupted runs, alternate-device recovery and checksummed journal restore. Private infrastructure remains private. |
 | **ConsciousBot** | AI-generated code can be plausible but incorrect without human review. | Private coding experiment; public case study explains a review-gated approach to proposals. |
 
 [Explore all six live case studies](https://aiseventhecreator.github.io/showcase.html) · [Read the portfolio project overview](https://github.com/aiseventhecreator/aiseventhecreator.github.io/blob/main/README.md) · [Explore the public case study source](https://github.com/aiseventhecreator/aiseventhecreator.github.io/blob/main/showcase.html)
@@ -62,6 +62,10 @@ All 14 engine tests passed in the development workspace. A live Chrome check exe
 - [Source and architecture](https://github.com/aiseventhecreator/ex1-revenue-intelligence-lab) · [14 automated tests, including 256 evidence-state combinations](https://github.com/aiseventhecreator/ex1-revenue-intelligence-lab/blob/main/tests/engine.test.cjs) · [Release review](https://github.com/aiseventhecreator/ex1-revenue-intelligence-lab/pull/1).
 
 Independent original portfolio demo, not a partner's commercial product or private pipeline. No live AI inference, CRM integration, actual contact details or outreach. The 14 engine tests passed, and a live Chrome check verified account filters, hold restrictions, evidence gaps, review, export download and removal. Mobile, cross-browser and sales-outcome validation remain separate.
+
+## Featured public project: EX1 AIR Recovery Lab
+
+[Explore source and tests](https://github.com/aiseventhecreator/ex1-air-recovery-demo) · [Reviewed release](https://github.com/aiseventhecreator/ex1-air-recovery-demo/pull/1) · 21 passing engine tests. Fictional recovery workflow; no real device control, secure backup or independent reliability certification.
 
 ## Featured public project: EX1 Command Center
 
