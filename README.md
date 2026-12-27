@@ -1,16 +1,70 @@
-## Hi there 👋
+# Ryan Alexander Cole
 
-<!--
-**aiseventhecreator/aiseventhecreator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Applied AI · Business Automation · Product Development · Community Innovation**
 
-Here are some ideas to get you started:
+I come to technology through real-world customer problems. My background in consultative sales, business development and customer experience gives me a practical lens: what is the problem, who needs the solution, and how do we know it works?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Today, I'm building and learning through applied AI, workflow automation, creative technology and community-focused education.
+
+[Portfolio website](https://aiseventhecreator.github.io/) · [Portfolio source](https://github.com/aiseventhecreator/aiseventhecreator.github.io) · [LinkedIn](https://www.linkedin.com/in/ryan-cole-b6b560177/)
+
+---
+
+## Selected work — six problems worth solving
+
+| Project | Problem I'm exploring | Current evidence |
+| --- | --- | --- |
+| **Project HERO** | AI access does not automatically produce AI fluency or opportunity. | Original AI verification learning prototype with ten fictional challenges and explanatory feedback. |
+| **Concierge One** | Fragmented customer intake and estimating can make service-business workflows unreliable. | Private prototype; public case study describes review-gated intake, scope and estimating. |
+| **Growth Partner AI** | Large prospect lists are not useful without fit evidence and prioritization. | Review prototype; public case study describes a structured prospect research workflow. |
+| **EX1 Command Center** | Managing projects, approvals and progress across disconnected tools creates friction. | Experimental local software; public case study describes coordination and evidence-led workflows. |
+| **EX1 AIR Bridge** | Work across different devices can become inconsistent or interrupted. | Private experiment; public case study describes checkpoints, verification and controlled recovery. |
+| **ConsciousBot** | AI-generated code can be plausible but incorrect without human review. | Private coding experiment; public case study explains a review-gated approach to proposals. |
+
+[Read the portfolio project overview](https://github.com/aiseventhecreator/aiseventhecreator.github.io/blob/main/README.md) · [Explore the public case study source](https://github.com/aiseventhecreator/aiseventhecreator.github.io/blob/main/showcase.html)
+
+## Featured public project: Project HERO AI Verification Lab
+
+**The goal:** Make responsible AI use approachable for beginners, including young adults exploring technology careers.
+
+- Ten original instructional scenarios covering sources, calculations, privacy, fairness, testing, uncertainty, transparency and human approval.
+- Immediate feedback, local practice progress and replay.
+- No API key or personal information required.
+- Written in HTML, CSS and JavaScript. AI-assisted development with reproducible test logic.
+
+**Evidence:** [Learning lab source](https://github.com/aiseventhecreator/aiseventhecreator.github.io/blob/main/lab.js) · [69 simulated-DOM checks](https://github.com/aiseventhecreator/aiseventhecreator.github.io/blob/main/tests/lab.test.cjs) · [Portfolio release pull request](https://github.com/aiseventhecreator/aiseventhecreator.github.io/pull/1)
+
+The logic checks passed; full browser certification and learner outcome research are separate next steps. The wider HERO education initiative is early-stage; funding, cohort launch and participant outcomes are not claimed.
+
+## How I approach building
+
+1. Start with a real problem and the people affected by it.
+2. Define a bounded, testable workflow.
+3. Use AI tools transparently to support research, prototyping and development.
+4. Verify outputs, document limitations and preserve human approval for consequential actions.
+5. Iterate from evidence and feedback.
+
+## Skills and learning
+
+- Consultative technology sales, customer discovery, CRM and commercial workflows.
+- AI-assisted product development, prompt design, workflow automation and verification.
+- Practical learning through HTML, CSS, JavaScript and Python projects, GitHub repositories and repeatable tests.
+- General Assembly AI technology sales training and CRM administration coursework.
+
+## Building in public — engineering journal
+
+| Milestone | Evidence & next step |
+| --- | --- |
+| December 2026 — Public portfolio | Six project case studies documented with honest development status; [release and review history](https://github.com/aiseventhecreator/aiseventhecreator.github.io/pull/1). |
+| December 2026 — HERO learning lab | Ten original practice scenarios, with 69 logic checks and source available for review. Next: browser validation and learner feedback. |
+| Next — Public-safe product demos | Build reproducible, synthetic-data demonstrations of business and automation workflows without exposing private repositories or customer records. |
+
+## Let's build something meaningful
+
+I'm open to technology sales and AI adoption roles, applied AI and product-development opportunities, apprenticeships, paid cohorts, fellowships, mentorship and collaborative community projects.
+
+My goal is to turn curiosity into capability, capability into solutions, and solutions into opportunity.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/ryan-cole-b6b560177/) · [Explore my public portfolio repository](https://github.com/aiseventhecreator/aiseventhecreator.github.io)
+
+*This profile describes work at different stages and distinguishes demonstrated artifacts from proposals. I use AI-assisted development and value transparent attribution, independent verification and responsible handling of private information.*
