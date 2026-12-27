@@ -6,7 +6,7 @@ I come to technology through real-world customer problems. My background in cons
 
 Today, I'm building and learning through applied AI, workflow automation, creative technology and community-focused education.
 
-[Portfolio website](https://aiseventhecreator.github.io/) · [Portfolio source](https://github.com/aiseventhecreator/aiseventhecreator.github.io) · [LinkedIn](https://www.linkedin.com/in/ryan-cole-b6b560177/)
+**[Start here — six live demos and evidence](https://aiseventhecreator.github.io/walkthrough.html)** · [Portfolio website](https://aiseventhecreator.github.io/) · [Portfolio source](https://github.com/aiseventhecreator/aiseventhecreator.github.io) · [LinkedIn](https://www.linkedin.com/in/ryan-cole-b6b560177/)
 
 ---
 
