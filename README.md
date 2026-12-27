@@ -65,7 +65,7 @@ Independent original portfolio demo, not a partner's commercial product or priva
 
 ## Featured public project: ConsciousBot Review Lab
 
-[Explore source and tests](https://github.com/aiseventhecreator/consciousbot-review-lab) · [Reviewed release](https://github.com/aiseventhecreator/consciousbot-review-lab/pull/1) · 26 passing engine tests. Compare fixed proposals, run their included tests, block failed proposals and invalidate approval when a revision changes. Educational simulation without live AI inference or arbitrary execution.
+**[Launch the live ConsciousBot Review Lab](https://aiseventhecreator.github.io/consciousbot-review-lab/)** · [Explore source and tests](https://github.com/aiseventhecreator/consciousbot-review-lab) · [Reviewed release](https://github.com/aiseventhecreator/consciousbot-review-lab/pull/1) · 26 passing engine tests. Compare fixed proposals, run their included tests, block failed proposals and invalidate approval when a revision changes. Live Chrome verified all six candidate results and stale approval invalidation. Educational simulation without live AI inference or arbitrary execution.
 
 ## Featured public project: EX1 AIR Recovery Lab
 
