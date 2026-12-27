@@ -17,7 +17,7 @@ Today, I'm building and learning through applied AI, workflow automation, creati
 | **Project HERO** | AI access does not automatically produce AI fluency or opportunity. | Original AI verification learning prototype with ten fictional challenges and explanatory feedback. |
 | **Concierge One** | Fragmented customer intake and estimating can make service-business workflows unreliable. | [Public-safe demo repository](https://github.com/aiseventhecreator/concierge-one-demo): fictional scope, transparent estimate, human review and export; private application remains separate. |
 | **EX1 Revenue Intelligence Lab** | Large prospect lists are not useful without fit evidence and prioritization. | [Original public demo](https://github.com/aiseventhecreator/ex1-revenue-intelligence-lab): 12 fictional accounts, explainable scoring, evidence gaps, hard holds and reviewed discovery shortlist. |
-| **EX1 Command Center** | Managing projects, approvals and progress across disconnected tools creates friction. | Experimental local software; public case study describes coordination and evidence-led workflows. |
+| **EX1 Command Center** | Managing projects, approvals and progress across disconnected tools creates friction. | [Original public demo](https://github.com/aiseventhecreator/ex1-command-center-demo): nine fictional missions, dependency gates, approval and interruption recovery. |
 | **EX1 AIR Bridge** | Work across different devices can become inconsistent or interrupted. | Private experiment; public case study describes checkpoints, verification and controlled recovery. |
 | **ConsciousBot** | AI-generated code can be plausible but incorrect without human review. | Private coding experiment; public case study explains a review-gated approach to proposals. |
 
@@ -63,6 +63,16 @@ All 14 engine tests passed in the development workspace. A live Chrome check exe
 
 Independent original portfolio demo, not a partner's commercial product or private pipeline. No live AI inference, CRM integration, actual contact details or outreach. The 14 engine tests passed, and a live Chrome check verified account filters, hold restrictions, evidence gaps, review, export download and removal. Mobile, cross-browser and sales-outcome validation remain separate.
 
+## Featured public project: EX1 Command Center
+
+**The goal:** preserve accountable project progress when work is interrupted or approval is required.
+
+- Nine fictional missions with dependency-aware status, two approval gates and explicit retry after failure or interruption.
+- Deterministic event replay, JSON checkpoint export and validated restore.
+- [Source and architecture](https://github.com/aiseventhecreator/ex1-command-center-demo) · [29 passing automated engine tests](https://github.com/aiseventhecreator/ex1-command-center-demo/blob/main/tests/engine.test.cjs) · [Release review](https://github.com/aiseventhecreator/ex1-command-center-demo/pull/1).
+
+Browser-only simulation; no live device access, scheduling, private records, or authenticated audit trail. GitHub Pages deployment is configured; local usage is documented in the repository.
+
 ## How I approach building
 
 1. Start with a real problem and the people affected by it.
@@ -86,6 +96,7 @@ Independent original portfolio demo, not a partner's commercial product or priva
 | December 2026 — HERO learning lab | Ten original practice scenarios, with 69 logic checks and source available for review. Live Chrome functional check completed; next: mobile and cross-browser testing, and learner feedback. |
 | December 2026 — Concierge One demo | [Public source and reviewed release](https://github.com/aiseventhecreator/concierge-one-demo/pull/1), three synthetic scenarios and 14 passing engine tests. |
 | December 2026 — EX1 Revenue Intelligence Lab | [Reviewed release](https://github.com/aiseventhecreator/ex1-revenue-intelligence-lab/pull/1), 12 sample accounts and 14 passing engine tests. |
+| December 2026 — EX1 Command Center | [Reviewed release](https://github.com/aiseventhecreator/ex1-command-center-demo/pull/1), nine fictional missions and 29 passing engine tests. |
 | Next — Public-safe product demos | Build reproducible, synthetic-data demonstrations of business and automation workflows without exposing private repositories or customer records. |
 
 ## Let's build something meaningful
