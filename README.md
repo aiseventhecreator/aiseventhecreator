@@ -21,7 +21,7 @@ Today, I'm building and learning through applied AI, workflow automation, creati
 | **EX1 AIR Bridge** | Work across different devices can become inconsistent or interrupted. | Private experiment; public case study describes checkpoints, verification and controlled recovery. |
 | **ConsciousBot** | AI-generated code can be plausible but incorrect without human review. | Private coding experiment; public case study explains a review-gated approach to proposals. |
 
-[Read the portfolio project overview](https://github.com/aiseventhecreator/aiseventhecreator.github.io/blob/main/README.md) · [Explore the public case study source](https://github.com/aiseventhecreator/aiseventhecreator.github.io/blob/main/showcase.html)
+[Explore all six live case studies](https://aiseventhecreator.github.io/showcase.html) · [Read the portfolio project overview](https://github.com/aiseventhecreator/aiseventhecreator.github.io/blob/main/README.md) · [Explore the public case study source](https://github.com/aiseventhecreator/aiseventhecreator.github.io/blob/main/showcase.html)
 
 ## Featured public project: Project HERO AI Verification Lab
 
@@ -32,9 +32,11 @@ Today, I'm building and learning through applied AI, workflow automation, creati
 - No API key or personal information required.
 - Written in HTML, CSS and JavaScript. AI-assisted development with reproducible test logic.
 
+**Try it:** [Launch the live AI Verification Lab](https://aiseventhecreator.github.io/lab.html)
+
 **Evidence:** [Learning lab source](https://github.com/aiseventhecreator/aiseventhecreator.github.io/blob/main/lab.js) · [69 simulated-DOM checks](https://github.com/aiseventhecreator/aiseventhecreator.github.io/blob/main/tests/lab.test.cjs) · [Portfolio release pull request](https://github.com/aiseventhecreator/aiseventhecreator.github.io/pull/1)
 
-The logic checks passed; full browser certification and learner outcome research are separate next steps. The wider HERO education initiative is early-stage; funding, cohort launch and participant outcomes are not claimed.
+The 69 logic checks passed, and a live Chrome session verified all ten challenges, correct and incorrect feedback, score persistence and replay. Cross-browser/mobile certification and learner outcome research remain separate next steps. The wider HERO education initiative is early-stage; funding, cohort launch and participant outcomes are not claimed.
 
 ## How I approach building
 
@@ -56,7 +58,7 @@ The logic checks passed; full browser certification and learner outcome research
 | Milestone | Evidence & next step |
 | --- | --- |
 | December 2026 — Public portfolio | Six project case studies documented with honest development status; [release and review history](https://github.com/aiseventhecreator/aiseventhecreator.github.io/pull/1). |
-| December 2026 — HERO learning lab | Ten original practice scenarios, with 69 logic checks and source available for review. Next: browser validation and learner feedback. |
+| December 2026 — HERO learning lab | Ten original practice scenarios, with 69 logic checks and source available for review. Live Chrome functional check completed; next: mobile and cross-browser testing, and learner feedback. |
 | Next — Public-safe product demos | Build reproducible, synthetic-data demonstrations of business and automation workflows without exposing private repositories or customer records. |
 
 ## Let's build something meaningful
