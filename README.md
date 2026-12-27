@@ -67,11 +67,13 @@ Independent original portfolio demo, not a partner's commercial product or priva
 
 **The goal:** preserve accountable project progress when work is interrupted or approval is required.
 
+**[Launch the live Command Center](https://aiseventhecreator.github.io/ex1-command-center-demo/)**
+
 - Nine fictional missions with dependency-aware status, two approval gates and explicit retry after failure or interruption.
 - Deterministic event replay, JSON checkpoint export and validated restore.
 - [Source and architecture](https://github.com/aiseventhecreator/ex1-command-center-demo) · [29 passing automated engine tests](https://github.com/aiseventhecreator/ex1-command-center-demo/blob/main/tests/engine.test.cjs) · [Release review](https://github.com/aiseventhecreator/ex1-command-center-demo/pull/1).
 
-Browser-only simulation; no live device access, scheduling, private records, or authenticated audit trail. GitHub Pages deployment is configured; local usage is documented in the repository.
+Browser-only simulation; no live device access, scheduling, private records, or authenticated audit trail. Live Chrome check exercised interruption, retry, approval revocation, reload, valid and invalid restoration, and all nine missions to completion. Mobile and cross-browser testing remain separate.
 
 ## How I approach building
 
