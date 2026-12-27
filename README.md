@@ -65,7 +65,7 @@ Independent original portfolio demo, not a partner's commercial product or priva
 
 ## Featured public project: EX1 AIR Recovery Lab
 
-[Explore source and tests](https://github.com/aiseventhecreator/ex1-air-recovery-demo) · [Reviewed release](https://github.com/aiseventhecreator/ex1-air-recovery-demo/pull/1) · 21 passing engine tests. Fictional recovery workflow; no real device control, secure backup or independent reliability certification.
+**[Launch the live AIR recovery simulation](https://aiseventhecreator.github.io/ex1-air-recovery-demo/)** · [Explore source and tests](https://github.com/aiseventhecreator/ex1-air-recovery-demo) · [Reviewed release](https://github.com/aiseventhecreator/ex1-air-recovery-demo/pull/1) · 21 passing engine tests. Live Chrome verified retained progress, interruption, alternate-device recovery, reload persistence and all four steps completed. Fictional recovery workflow; no real device control, secure backup or independent reliability certification.
 
 ## Featured public project: EX1 Command Center
 
@@ -103,6 +103,7 @@ Browser-only simulation; no live device access, scheduling, private records, or 
 | December 2026 — Concierge One demo | [Public source and reviewed release](https://github.com/aiseventhecreator/concierge-one-demo/pull/1), three synthetic scenarios and 14 passing engine tests. |
 | December 2026 — EX1 Revenue Intelligence Lab | [Reviewed release](https://github.com/aiseventhecreator/ex1-revenue-intelligence-lab/pull/1), 12 sample accounts and 14 passing engine tests. |
 | December 2026 — EX1 Command Center | [Reviewed release](https://github.com/aiseventhecreator/ex1-command-center-demo/pull/1), nine fictional missions and 29 passing engine tests. |
+| December 2026 — EX1 AIR Recovery Lab | [Reviewed release](https://github.com/aiseventhecreator/ex1-air-recovery-demo/pull/1), 21 passing engine tests and live recovery walkthrough. |
 | Next — Public-safe product demos | Build reproducible, synthetic-data demonstrations of business and automation workflows without exposing private repositories or customer records. |
 
 ## Let's build something meaningful
