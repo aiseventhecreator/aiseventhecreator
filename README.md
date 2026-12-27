@@ -55,11 +55,13 @@ All 14 engine tests passed in the development workspace. A live Chrome check exe
 
 **The goal:** bring the discipline of consultative B2B sales into a transparent, testable account prioritization workflow.
 
+**[Launch the live Revenue Intelligence Lab](https://aiseventhecreator.github.io/ex1-revenue-intelligence-lab/)**
+
 - Twelve fictional account scenarios; separate supported evidence from hypotheses and expose missing qualification information.
 - Four weighted factors, explainable ranks, non-negotiable hold restrictions, and human-reviewed discovery planning.
 - [Source and architecture](https://github.com/aiseventhecreator/ex1-revenue-intelligence-lab) · [14 automated tests, including 256 evidence-state combinations](https://github.com/aiseventhecreator/ex1-revenue-intelligence-lab/blob/main/tests/engine.test.cjs) · [Release review](https://github.com/aiseventhecreator/ex1-revenue-intelligence-lab/pull/1).
 
-Independent original portfolio demo, not a partner's commercial product or private pipeline. No live AI inference, CRM integration, actual contact details or outreach. The 14 engine tests passed; browser and sales-outcome validation are separate.
+Independent original portfolio demo, not a partner's commercial product or private pipeline. No live AI inference, CRM integration, actual contact details or outreach. The 14 engine tests passed, and a live Chrome check verified account filters, hold restrictions, evidence gaps, review, export download and removal. Mobile, cross-browser and sales-outcome validation remain separate.
 
 ## How I approach building
 
